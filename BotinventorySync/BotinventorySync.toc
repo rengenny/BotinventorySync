@@ -1,0 +1,11 @@
+## Interface: 16001, 16000, 15000, 11506, 11505
+## Title: BotinventorySync
+## Notes: Unified alt-bot backpack with quick-swap and auto-cache for item IDs  / Унифицированный рюкзак для альт-персонажей с функцией быстрой смены и автоматическим кэшированием ID предметов
+## Author: rengenny
+## Version: 1.0
+## SavedVariables: BotinventorySyncDB
+
+Locale.lua
+BotinventorySync_DB.lua
+BotinventorySync.lua
+
